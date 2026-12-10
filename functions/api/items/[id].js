@@ -1,5 +1,5 @@
-import { json, requireUser } from '../_lib/auth.js';
-import { getState } from '../_lib/state.js';
+import { json, requireUser } from '../../_lib/auth.js';
+import { getState } from '../../_lib/state.js';
 
 export async function onRequestDelete({ request, env, params }) {
   const { user, response } = await requireUser(request, env);
